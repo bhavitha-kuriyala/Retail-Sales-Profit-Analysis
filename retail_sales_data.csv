@@ -1,0 +1,13 @@
+sale_id,order_date,region,city,category,sub_category,sales,quantity,discount,profit
+SL001,2026-01-10,South,Hyderabad,Technology,Laptops,60000,1,0.05,9000
+SL002,2026-01-14,South,Bengaluru,Office Supplies,Binders,1500,5,0.20,-150
+SL003,2026-01-22,West,Mumbai,Furniture,Chairs,18000,2,0.10,2200
+SL004,2026-02-05,North,Delhi,Technology,Smartphones,35000,1,0.00,6500
+SL005,2026-02-18,South,Chennai,Furniture,Tables,25000,1,0.30,-3200
+SL006,2026-03-02,South,Hyderabad,Technology,Accessories,4500,3,0.00,1350
+SL007,2026-03-11,East,Kolkata,Office Supplies,Paper,2400,6,0.10,480
+SL008,2026-03-25,West,Pune,Technology,Monitors,28000,2,0.05,4200
+SL009,2026-04-04,North,Delhi,Furniture,Bookcases,14000,1,0.25,-1400
+SL010,2026-04-19,South,Hyderabad,Office Supplies,Storage,6000,2,0.00,1500
+SL011,2026-05-08,West,Mumbai,Technology,Laptops,65000,1,0.05,9750
+SL012,2026-05-21,South,Bengaluru,Technology,Smartphones,32000,1,0.10,4800
